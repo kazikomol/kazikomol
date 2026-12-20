@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Kazi%20Komol&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20UI%2FUX%20Designer&descAlignY=55&descAlign=50" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=10B981&height=200&section=header&text=Kazi%20Komol&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20and%20UI-UX%20Designer&descAlignY=55&descAlign=50" width="100%" alt="Header Banner" />
 </div>
 
 <h1 align="center">Hi, I'm Kazi Komol 👋</h1>
