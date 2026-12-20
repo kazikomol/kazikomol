@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=10B981&height=200&section=header&text=Kazi%20Komol&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20and%20UI-UX%20Designer&descAlignY=55&descAlign=50" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:0EA5E9,100:8B5CF6&height=220&section=header&text=Kazi%20Komol&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20and%20UI-UX%20Designer&descAlignY=58&descAlign=50" width="100%" alt="Header Banner" />
 </div>
 
 <h1 align="center">Hi, I'm Kazi Komol 👋</h1>
 
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=4th-year+CSE+student+at+UIU;Full-stack+web+developer;UI%2FUX+designer" alt="Typing SVG" /></a></p>
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=4th-year+CSE+student+at+UIU;Full-stack+web+developer;UI%2FUX+designer" alt="Typing SVG" /></a></p>
 
 <h4 align="left">I am a 4th-year Computer Science & Engineering undergraduate at United International University (UIU), Dhaka, Bangladesh. I build full-stack web applications with JavaScript, React, Next.js, Node.js and MongoDB, and design user-friendly interfaces in Figma. I have a strong passion for solving real problems and building modern web applications.</h4>
 
