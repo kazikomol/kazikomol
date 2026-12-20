@@ -1,12 +1,24 @@
-# Hi, I'm Kazi Komol 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Kazi%20Komol&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20UI%2FUX%20Designer&descAlignY=55&descAlign=50" width="100%" alt="Header Banner" />
+</div>
 
-**Full-Stack Developer & UI/UX Designer** · 4th-year CSE student at United International University (UIU), Dhaka, Bangladesh
+<h1 align="center">Hi, I'm Kazi Komol 👋</h1>
 
-I build full-stack web applications with JavaScript, React, Next.js, Node.js and MongoDB, and design user-friendly interfaces in Figma. Outside code, I lead volunteer teams and large university events as Co-Head of Event & Operations at UIU APP Forum.
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=4th-year+CSE+student+at+UIU;Full-stack+web+developer;UI%2FUX+designer" alt="Typing SVG" /></a></p>
 
-🔭 Currently seeking my **first internship** in web development, UI/UX, product, or event & operations — Dhaka or remote.
+<h4 align="left">I am a 4th-year Computer Science & Engineering undergraduate at United International University (UIU), Dhaka, Bangladesh. I build full-stack web applications with JavaScript, React, Next.js, Node.js and MongoDB, and design user-friendly interfaces in Figma. I have a strong passion for solving real problems and building modern web applications.</h4>
 
-## Featured Projects
+###
+
+<h2 align="left">About me</h2>
+
+###
+
+<h4 align="left">🔭&nbsp; &nbsp;I'm currently seeking my first internship in web development, UI/UX, product, or event & operations.<br>🤝&nbsp; &nbsp;I'm looking to collaborate on projects that solve real problems.<br>🌱&nbsp; &nbsp;I'm currently improving my UI/UX design skills in Figma and product thinking.<br>👨🏻‍💻&nbsp; &nbsp;Most of my projects are available on GitHub and my portfolio.<br>🏆&nbsp; &nbsp;Co-Head of Event & Operations (volunteer) at UIU APP Forum — leading volunteer teams and large university events.<br>💬&nbsp; &nbsp;Ask me about anything tech related, I am happy to help.</h4>
+
+###
+
+<h2 align="left">Featured Projects</h2>
 
 | Project | What it is | Links |
 |---|---|---|
@@ -15,21 +27,61 @@ I build full-stack web applications with JavaScript, React, Next.js, Node.js and
 | **SPARRSO Redesign** | Figma redesign of the SPARRSO website ("Bangladesh from Space") for the a2i UI Design Challenge — homepage + flood-map inner pages, desktop & mobile, in Bangla | [Portfolio](https://kazi-komol-portfolio.vercel.app/#projects) |
 | **TurfHub** | Turf booking app UI/UX — user flows, wireframes and interactive Figma prototype (team project) | [Portfolio](https://kazi-komol-portfolio.vercel.app/#projects) |
 
-## Skills
+###
 
-- **Languages:** JavaScript (ES6+), C, C++, Java, SQL
-- **Frontend:** React, Next.js, React Router, Tailwind CSS, DaisyUI, HeroUI, HTML5, CSS3, Framer Motion
-- **Backend & Database:** Node.js, Express.js, REST APIs, MongoDB, MySQL, JWT, Better Auth, Google OAuth
-- **UI/UX & Product:** Figma, user flows, wireframing, prototyping, requirement analysis, Jira, SDLC, SRS
-- **Tools:** Git, GitHub, VS Code, Vercel, Canva, Meta Business Suite
+<h2 align="left">Programming Languages</h2>
 
-## Leadership (Volunteer)
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+</div>
+
+###
+
+<h2 align="left">Libraries, Frameworks and more...</h2>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+</div>
+
+###
+
+<h2 align="left">Leadership (Volunteer)</h2>
 
 - **Co-Head of Event & Operations, UIU APP Forum** (Oct 2025 – Present) — leading volunteer teams and large university events, including a 36-team campus Treasure Hunt and the Robi Axiata PLC / bdapps National Android Development Bootcamp roadshow at UIU
 - **Junior Executive, UIU APP Forum** (Jul 2024 – Sep 2025)
 - **Campus Ambassador, UIU CSE FEST 2025**
 
-## Connect
+###
+
+<h2 align="left">Connect with me</h2>
 
 - 🌐 Portfolio: https://kazi-komol-portfolio.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/kazi-komol/
